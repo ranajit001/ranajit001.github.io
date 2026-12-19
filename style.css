@@ -1102,3 +1102,274 @@ footer span a:hover {
     padding: 10px;
   } */
 } 
+
+/* experience section */
+.experience {
+  padding: 60px 100px 30px;
+}
+
+.experience .sec-heading {
+  text-align: center;
+  font-size: 35px;
+  font-weight: 700;
+  color: #4a0651;
+}
+
+.experience-card {
+  margin-top: 30px;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.042);
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.experience-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 30px;
+}
+
+.experience-head h3 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #dc143c;
+}
+
+.experience-head a,
+.contact .sub-title a {
+  color: inherit;
+}
+
+.experience-date {
+  text-align: right;
+}
+
+.experience-card h4 {
+  margin: 30px 0 20px;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.points {
+  padding-left: 20px;
+  margin: 0 0 20px;
+}
+
+.points li {
+  margin-bottom: 6px;
+}
+
+.app-shots {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 230px));
+  justify-content: center;
+  gap: 24px;
+}
+
+.app-shots figure {
+  margin: 0;
+  text-align: center;
+}
+
+.app-shots img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid #ccc;
+}
+
+.app-shots figcaption {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.about .education {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.about .education span {
+  display: block;
+  color: #666;
+  font-size: 14px;
+}
+
+/* project cards: show whole screenshots */
+.demo-note {
+  text-align: center;
+  margin: 0;
+}
+
+.projects-list .project-card {
+  align-items: center;
+}
+
+.projects-list .project-card .card-img {
+  height: auto;
+}
+
+.projects-list .project-card .carousel-item {
+  aspect-ratio: 16 / 10;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--shot-bg);
+}
+
+.projects-list .project-card .card-img .carousel-item img {
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.projects-list .project-card .carousel-indicators {
+  bottom: 20px;
+}
+
+.projects-list .project-card .carousel-indicators button {
+  background-color: #dc143c;
+}
+
+.projects-list .project-card .carousel-control-prev-icon,
+.projects-list .project-card .carousel-control-next-icon {
+  padding: 18px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.55);
+  background-size: 50%;
+}
+
+.projects-list .project-card .card-details .title {
+  margin-bottom: 15px;
+}
+
+.projects-list .project-card .card-details .card-sub-details {
+  gap: 20px;
+}
+
+.projects-list .project-card .card-details .card-sub-details .tech-stack .icons {
+  gap: 8px;
+}
+
+.projects-list .project-card .card-details .card-sub-details .tech-stack .icons img {
+  margin-right: 0;
+}
+
+.projects-list .project-card .link-buttons a {
+  padding: 5px 20px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #dc143c;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+/* skills */
+.tech-stack-wrapper {
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.tech-stack-box {
+  width: 110px;
+  height: 110px;
+  border-radius: 20px;
+}
+
+.tech-stack-box img {
+  width: 70%;
+  max-height: 70%;
+  object-fit: contain;
+}
+
+.skill-groups {
+  width: 100%;
+  max-width: 900px;
+  margin: 40px 0 0;
+}
+
+.skill-groups div {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 4px 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.skill-groups dd {
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .experience {
+    padding: 50px 20px 20px;
+  }
+
+  .projects-list {
+    padding: 20px;
+  }
+
+  .projects-list .project-card {
+    flex-direction: column;
+  }
+
+  .projects-list .project-card .card-img,
+  .projects-list .project-card .card-details {
+    width: 100%;
+  }
+
+  .app-shots {
+    grid-template-columns: repeat(2, minmax(0, 230px));
+  }
+}
+
+@media (max-width: 600px) {
+  .experience .sec-heading {
+    font-size: 28px;
+  }
+
+  .experience-card {
+    padding: 20px;
+  }
+
+  .experience-date {
+    text-align: left;
+  }
+
+  .projects-list .project-card .card-details .desc,
+  .projects-list .project-card .card-details .points {
+    font-size: 15px;
+  }
+
+  .app-shots {
+    gap: 14px;
+  }
+
+  .tech-stack-wrapper {
+    gap: 14px;
+  }
+
+  .tech-stack-box {
+    width: 80px;
+    height: 80px;
+  }
+
+  .skill-groups div {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* contact rows: keep icon and text on one line (Bootstrap's .row wraps them) */
+.contact .contact-content .row {
+  flex-wrap: nowrap;
+}
+
+.contact .contact-content .row > * {
+  width: auto;
+}
+
+/* keep the top of the head in frame when the photo is cropped */
+.about .about-content .left img {
+  object-position: top;
+}

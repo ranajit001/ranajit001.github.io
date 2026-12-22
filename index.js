@@ -24,12 +24,23 @@ $(document).ready(function () {
     });
 
     // applying smooth scroll on menu items click
-    $(".navbar .menu li a").click(function (e) {
+    $(".navbar .menu li a[href^='#']").click(function (e) {
         e.preventDefault();
         var target = $(this).attr("href");
         $("html, body").animate({
             scrollTop: $(target).offset().top
         }, "slow");
+    });
+
+    // resume: the link opens the resume in a new tab (target=_blank),
+    // and this also starts a download of the PDF
+    $(".resume-link, .resume-button").click(function () {
+        var match = this.href.match(/\/d\/([^/]+)/);
+        if (!match) return;
+        var downloadUrl = "https://drive.google.com/uc?export=download&id=" + match[1];
+        setTimeout(function () {
+            window.location.href = downloadUrl;
+        }, 100);
     });
 
     // toggle menu/navbar script
